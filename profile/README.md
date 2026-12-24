@@ -31,7 +31,7 @@
   </tr>
   <tr>
     <td><a href="https://github.com/raskell-io/kurumi"><img src="assets/tile-kurumi.png" alt="Kurumi: a second brain that works offline" width="260"></a></td>
-    <td><a href="https://github.com/raskell-io/manabi"><img src="assets/tile-manabi.png" alt="Manabi: learn to read Chinese, Japanese and Hebrew" width="260"></a></td>
+    <td><a href="https://github.com/raskell-io/manabi"><img src="assets/tile-manabi.png" alt="Manabi: learn to read and speak five languages" width="260"></a></td>
     <td><a href="https://github.com/raskell-io/kishi"><img src="assets/tile-kishi.png" alt="Kishi: chess, shogi and Go on your own device" width="260"></a></td>
   </tr>
   <tr>
@@ -75,7 +75,7 @@ Some stay fun. Both are fine.
 Things you can open right now. Your data stays on your device; the simulations and games run in the browser.
 
 - **[Kurumi](https://kurumi.raskell.io)** ([GitHub](https://github.com/raskell-io/kurumi)): a local-first, AI-native second brain that works offline.
-- **[Manabi](https://manabi.raskell.io)** ([GitHub](https://github.com/raskell-io/manabi)): 学 a reading-first language-learning app for Chinese, Japanese, and Hebrew.
+- **[Manabi](https://manabi.raskell.io)** ([GitHub](https://github.com/raskell-io/manabi)): 学 a reading-first language-learning app for Mandarin, Cantonese, Japanese, Korean, and Hebrew.
 - **[Kishi](https://kishi.raskell.io)** ([GitHub](https://github.com/raskell-io/kishi)): 騎士 chess, shogi and Go against engines written in Rust, on your own device.
 - **[Paw & Claw](https://pawandclaw.raskell.io)** ([GitHub](https://github.com/raskell-io/paw-and-claw)): turn-based tactics in the spirit of Advance Wars, fought by woodland armies.
 - **[Rainbow River](https://rainbowriver.raskell.io)** ([GitHub](https://github.com/raskell-io/rainbow-river)): a handheld-era fishing game, and the first WASM-AD cartridge.
